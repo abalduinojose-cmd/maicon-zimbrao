@@ -188,6 +188,16 @@ a{color:inherit;text-decoration:none}
 .chip svg{width:15px;height:15px}
 .chip.sp svg{color:#1ed760}.chip.yt svg{color:#ff4b4b}
 .cta.wa .ico svg,.cta.sp .ico svg,.cta.yt .ico svg{width:24px;height:24px}
+/* outras músicas: linha compacta em vidro, capa pequena e play do Spotify */
+.faixa{display:grid;grid-template-columns:56px minmax(0,1fr) auto;align-items:center;gap:14px;padding:10px 12px 10px 10px;border-radius:20px;transition:transform .3s var(--saida)}
+.faixa img{display:block;width:56px;height:56px;border-radius:12px;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,.1)}
+.faixa-txt{min-width:0}
+.faixa-txt small{display:block;font-size:.64rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.faixa-txt strong{display:block;margin-top:3px;font-family:var(--display);font-weight:800;font-size:.98rem;letter-spacing:-.015em;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.faixa-play{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#1ed760;color:#000;box-shadow:0 8px 20px -8px rgba(30,215,96,.7);transition:transform .35s var(--saida)}
+.faixa-play svg{width:18px;height:18px}
+.faixa:hover .faixa-play{transform:scale(1.08)}
+.faixa:active{transform:scale(.985)}
 
 /* redes: barra minimalista de ícones em vidro; a cor da marca só aparece no toque */
 .dock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:16px 8px 14px;border-radius:24px}
@@ -479,7 +489,7 @@ a{color:inherit;text-decoration:none}
     </div>
 
     <section class="secao revelar" aria-labelledby="t-lanc">
-      <div class="cabeca"><h2 id="t-lanc">Lançamento</h2><a href="https://open.spotify.com/artist/3nrKWCVEmRI25PtYWvhnrk" target="_blank" rel="noopener">Ver discografia</a></div>
+      <div class="cabeca"><h2 id="t-lanc">Músicas</h2><a href="https://open.spotify.com/artist/3nrKWCVEmRI25PtYWvhnrk" target="_blank" rel="noopener">Ver discografia</a></div>
       <article class="lanc vidro">
         <a class="capa" href="https://open.spotify.com/track/0lVuyLQMQOv1LC6AII9Od4" target="_blank" rel="noopener" aria-label="Ouvir Pronto pra Errar no Spotify"><img src="img/capa.jpg" alt="" width="300" height="300"></a>
         <div class="lanc-info">
@@ -495,6 +505,11 @@ a{color:inherit;text-decoration:none}
           </div>
         </div>
       </article>
+      <a class="faixa vidro" href="https://open.spotify.com/track/2RhZ8P0YVqpVV7e8Wx6i3q" target="_blank" rel="noopener" aria-label="Ouvir Me Dá Sua Mão no Spotify">
+        <img src="img/capa-me-da-sua-mao.jpg" alt="" width="300" height="300" loading="lazy">
+        <span class="faixa-txt"><small>Single · 2022</small><strong>Me Dá Sua Mão</strong></span>
+        <span class="faixa-play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
+      </a>
     </section>
 
     <section class="secao revelar" aria-labelledby="t-redes">
